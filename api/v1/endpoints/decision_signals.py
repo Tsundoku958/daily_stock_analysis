@@ -32,7 +32,7 @@ admin_session_cookie = APIKeyCookie(
     scheme_name="AdminSessionCookie",
     auto_error=False,
 )
-router = APIRouter(dependencies=[Security(admin_session_cookie)])
+router = APIRouter(prefix="/decision-signals",dependencies=[Security(admin_session_cookie)])
 
 AUTH_RESPONSE = {
     401: {

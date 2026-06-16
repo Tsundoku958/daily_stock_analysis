@@ -58,7 +58,7 @@ from src.market_phase_summary import extract_market_phase_summary
 
 logger = logging.getLogger(__name__)
 
-router = APIRouter()
+router = APIRouter(prefix="/history")
 
 
 def _normalize_code_for_grouping(code: str) -> str:
